@@ -18,5 +18,11 @@ No build step, no server code, no API keys, no dependencies.
 
 - PNG export renders at up to 8× density on desktop; phones step down to stay inside the browser canvas limit.
 - PDF export uses the browser print dialog — choose "Save as PDF" as the destination.
-- Nothing is sent anywhere. All calculations run in the browser; no data leaves the device.
+- All plan calculations run in the browser; your inputs never leave the device.
+- The optional feedback card is the one exception: if you submit it, your rating, name and the
+  plan's parameters are appended as a row to the linked Google Sheet (Apps Script web app).
+  Skipping the card sends nothing. See `google-apps-script.md` in the source project to
+  re-point or disable it (clear `SHEET_URL`).
+- "Share with a friend" uses the OS share sheet where available and an in-app share panel
+  (WhatsApp, Telegram, X, email, copy link) elsewhere.
 - Not medical advice. Calorie estimates use the Mifflin–St Jeor equation with standard activity multipliers.
